@@ -1,3 +1,7 @@
+> **Maintenance ended · 5 December 2026**
+>
+> Settleview is retained as a personal prediction-market experiment. The code and research, including negative findings, remain available for reference. No further application maintenance or dependency updates are planned. The documentation below describes the last development snapshot.
+
 # Settleview
 
 **See where the window is likely to settle, then make your own call.**
